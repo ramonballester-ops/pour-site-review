@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Taproom Site Revisions</title>
+<meta name="description" content="December 2026 website revision for team review — Pour Taproom + Pizza Dynamo.">
+<style>
+  :root{--red:#cc3337;--ink:#1a1a2e;--ink-soft:#2b2b40;--cream:#faf6ef;--cream-dark:#f1eadd;--gold:#e8a33d}
+  :root:not([data-theme="light"]){color-scheme:light}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Avenir Next','Segoe UI',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;padding:0 16px 60px}
+  header{background:var(--ink);color:#fff;text-align:center;padding:54px 16px;margin:0 -16px 36px}
+  header h1{font-size:clamp(26px,5vw,44px);text-transform:uppercase;letter-spacing:1px}
+  header h1 em{font-style:normal;color:var(--gold)}
+  header p{color:#c5c1b4;max-width:640px;margin:12px auto 0}
+  .wrap{max-width:900px;margin:0 auto}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--red)}
+  h2{margin:34px 0 12px;font-size:24px}
+  .sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+  .sites a{display:block;background:#fff;border-radius:14px;padding:24px;text-decoration:none;color:var(--ink);box-shadow:0 4px 18px rgba(26,26,46,.08);border-top:5px solid var(--red)}
+  .sites a:hover{transform:translateY(-2px)}
+  .sites b{display:block;font-size:18px}
+  .sites span{font-size:13px;color:#5a5a6e}
+  ul.edits{margin:14px 0 0 20px}
+  ul.edits li{margin:10px 0;font-size:15px}
+  ul.edits b{color:var(--red)}
+  .note{background:var(--cream-dark);border-left:4px solid var(--gold);border-radius:8px;padding:16px 18px;margin-top:26px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <span class="kicker" style="color:var(--gold)">For Team Review &middot; December 2026</span>
+  <h1>Pour Taproom <em>Site Revisions</em></h1>
+  <p>Click into any site below — every page and every link between the sites works right here in this draft. Nothing is live yet.</p>
+</header>
+<div class="wrap">
+
+  <span class="kicker">Browse the drafts</span>
+  <div class="sites">
+    <a href="pour-atlanta/index.html"><b>Pour Taproom Atlanta</b><span>pourtaproomatlanta.com — Beltline taproom site</span></a>
+    <a href="pour-national/index.html"><b>Pour Taproom (Master)</b><span>pourtaproom.com — brand site, all cities</span></a>
+    <a href="pd-atl/index.html"><b>Pizza Dynamo Atlanta</b><span>pizzadynamoatl.com — NEW to the build</span></a>
+    <a href="pd-jax/index.html"><b>Pizza Dynamo Jacksonville</b><span>pizzadynamojax.com — NEW to the build</span></a>
+  </div>
+
+  <h2>What changed in this revision</h2>
+  <ul class="edits">
+    <li><b>Both Pizza Dynamo sites added to the build</b> — exact copies of the current live sites (all five pages each), now maintained alongside the Pour sites, with the edits below.</li>
+    <li><b>Pizza Dynamo Atlanta — hours:</b> Monday now shows <b>Closed &ndash; open holiday Mondays</b> (was Mon 4p&ndash;9p) and <b>"Closed Christmas Day"</b> added — in the footer of every page and on the Contact page. <i>Per ownership: hours changes are ATL only.</i></li>
+    <li><b>Pizza Dynamo Jacksonville — new menu:</b> the menu page now shows the <a href="pd-jax/menu.html">Dynamo Jax Menu 9.1.26</a> (replacing the old print menu). Hours unchanged.</li>
+    <li><b>Pour Beltline — hours:</b> homepage and Beltline Location page now match exactly (they had drifted apart): Monday Closed <i>&middot; open holiday Mondays</i>, Tue&ndash;Thu 12&ndash;10, Fri 12&ndash;Midnight, Sat 11:30&ndash;Midnight, Sun 11:30&ndash;9, <b>plus a "Christmas Day — Closed" row</b>. The "open on Mondays following holiday weekends" exception is confirmed accurate and stated on both Pour pages and the Pizza Dynamo ATL site.</li>
+    <li><b>Pour Beltline — menu page:</b> the outdated "Temp PD ATL Menu" image is gone; the <a href="pour-atlanta/beltline-menu.html">Pizza Dynamo section</a> now shows the current Beltline digital menu (pies, calzone, wings, salads — no sandwiches, which are Jacksonville-only).</li>
+    <li><b>Pizza Dynamo Atlanta — cleanup:</b> a broken Instagram-feed error message that shows on the live site was removed, and a <b>"Pour Taproom Beltline" link</b> was added to the footer Quick Links (the Pour site already links to Pizza Dynamo; now it links back).</li>
+  </ul>
+
+  <h2>Known items / for the final version</h2>
+  <ul class="edits">
+    <li>The "Send It" contact forms on both Pizza Dynamo sites came from WordPress and won't deliver on a static copy — they'll be wired to email delivery (same FormSubmit setup as the Pour contact form) in the final packaging, pending team sign-off on this draft.</li>
+    <li>The Jacksonville site's Instagram feed is shown as captured; the "Load More" button won't fetch new posts in this draft.</li>
+    <li>Knoxville's hours on the master site were <b>not</b> touched (new ownership sets those).</li>
+    <li>"Order Online" buttons still point to the live Toast ordering pages — those work.</li>
+  </ul>
+
+  <div class="note"><b>How to review:</b> click through each site like a customer would. Reply with anything that reads wrong — exact page + what to change. Once everyone signs off, the approved version gets packaged for the webhost (WordPress format) to upload.</div>
+
+</div>
+</body>
+</html>
