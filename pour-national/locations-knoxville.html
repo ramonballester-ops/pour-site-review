@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knoxville - Pour Taproom</title>
+<meta name="description" content="Pour Taproom Knoxville — 68 self-pour taps in the Old City. Craft beer, wine, cider &amp; seltzer by the ounce. Under new local ownership.">
+<link rel="icon" href="images/cropped-Logo_red-01.png">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+/* Knoxville page additions */
+.kx-subnav{background:var(--ink-soft);border-bottom:3px solid var(--red)}
+.kx-subnav .inner{max-width:1100px;margin:0 auto;padding:10px 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.kx-subnav a{color:#e9e9f2;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18)}
+.kx-subnav a:hover{color:var(--gold);border-color:var(--gold)}
+.pour-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:28px}
+.pour-item{background:var(--ink-soft);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px 18px}
+.pour-item b{display:block;font-size:15px;color:#fff}
+.pour-item span{font-size:13px;color:#c5c1b4}
+.pour-item .abv{float:right;color:var(--gold);font-weight:800;font-size:13px}
+.brew-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.brew-chips span{background:rgba(232,163,61,.12);border:1px solid rgba(232,163,61,.4);color:var(--gold);border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700}
+.menu-card{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:0 4px 18px rgba(26,26,46,.07)}
+.menu-card h3{font-size:16px;letter-spacing:2px;text-transform:uppercase;color:var(--red);border-bottom:2px solid var(--cream-dark);padding-bottom:10px}
+.menu-card ul{list-style:none;margin-top:14px}
+.menu-card li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #efe9dc;font-size:15px}
+.menu-card li:last-child{border-bottom:none}
+.menu-card li em{font-style:normal;color:#7a7a8e;font-size:13px;display:block}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:34px}
+/* Calendar */
+.cal-wrap{background:#fff;border-radius:var(--radius);box-shadow:0 4px 18px rgba(26,26,46,.07);overflow:hidden;margin-top:34px}
+.cal-head{background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 22px}
+.cal-head h3{font-size:20px;letter-spacing:1px;text-transform:uppercase}
+.cal-head button{background:var(--red);border:0;color:#fff;font-size:18px;font-weight:900;width:38px;height:38px;border-radius:999px;cursor:pointer}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr)}
+.cal-dow{background:var(--cream-dark);font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;text-align:center;padding:10px 4px;color:#6b6554}
+.cal-cell{min-height:92px;border-top:1px solid #efe9dc;border-left:1px solid #efe9dc;padding:6px;font-size:13px;position:relative}
+.cal-cell .d{font-weight:800;color:#8b8474;font-size:12px}
+.cal-cell.today{background:#fdf3e2}
+.cal-cell.today .d{color:var(--red)}
+.cal-ev{display:block;margin-top:4px;background:var(--ink);color:var(--gold);border-radius:6px;padding:3px 7px;font-size:11px;font-weight:700;line-height:1.35}
+.cal-ev.red{background:var(--red);color:#fff}
+.cal-ev.gold{background:var(--gold);color:#2b1d02}
+@media(max-width:700px){.cal-cell{min-height:64px;font-size:10px}.cal-ev{font-size:9px;padding:2px 4px}}
+/* Instagram */
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:34px;justify-items:center}
+.ig-grid blockquote{margin:0 !important;min-width:0 !important;max-width:100% !important}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html"><img src="images/PTRLogo-copy.png" alt="Pour Taproom" style="height:60px"></a>
+    <label for="navtoggle" class="nav-burger" aria-label="Menu">&#9776;</label>
+    <input type="checkbox" id="navtoggle">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="dd"><a href="locations.html">Locations</a>
+        <div class="dd-menu">
+          <a href="../pour-atlanta/index.html" target="_blank" rel="noopener">Atlanta</a>
+          <a href="https://pourtaproomcharleston.com/" target="_blank" rel="noopener">Charleston</a>
+          <a href="https://pourtaproomellicottville.godaddysites.com/" target="_blank" rel="noopener">Ellicottville</a>
+          <a href="https://jaxpourtaproom.com/" target="_blank" rel="noopener">Jacksonville</a>
+          <a href="locations-knoxville.html">Knoxville</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="video.html">Video</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="locations-knoxville-private-events.html">Book an Event</a>
+  </div>
+</nav>
+
+<div class="kx-subnav">
+  <div class="inner">
+    <a href="#taps">Tap Wall</a>
+    <a href="#menu">Food</a>
+    <a href="#calendar">Event Calendar</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#visit">Hours &amp; Directions</a>
+    <a href="locations-knoxville-private-events.html">Private Events</a>
+    <a href="locations-knoxville-about.html">Meet the Owners</a>
+  </div>
+</div>
+
+<div class="page-hero" style="background:linear-gradient(rgba(18,14,24,.74),rgba(26,26,46,.84)),url(images/knoxville-taproom.jpg) center 62%/cover no-repeat;padding-bottom:84px">
+  <span class="kicker" style="color:var(--gold)">Knoxville, TN &middot; The Old City</span>
+  <h1>Pour Taproom <em>Knoxville</em></h1>
+  <p>68 self-serve taps of craft beer, wine, cider &amp; seltzer in the heart of Knoxville's historic Old City. Pour as much or as little as you like — and only pay for what you pour.</p>
+  <div class="hero" style="padding:0;max-width:none">
+    <div class="stats" style="margin:30px 0 6px">
+      <div class="stat"><b>68</b><span>Rotating Taps</span></div>
+      <div class="stat"><b>&frac12;oz</b><span>Pour Anything, Taste Everything</span></div>
+      <div class="stat"><b>2017</b><span>Knoxville's Original Self-Pour Bar</span></div>
+      <div class="stat"><b>🇺🇸</b><span>Veteran-Owned</span></div>
+    </div>
+  </div>
+  <div class="cta-row">
+    <a class="btn btn-red" href="locations-knoxville-private-events.html">Book a Private Event</a>
+    <a class="btn btn-gold" href="#calendar">What's Happening</a>
+    <a class="btn btn-ghost" href="https://www.instagram.com/pourtaproomknoxville/" target="_blank" rel="noopener">@pourtaproomknoxville</a>
+  </div>
+</div>
+
+<a href="locations-knoxville-about.html" style="display:block;background:linear-gradient(90deg,#cc3337,#8e1a1e);color:#fff;text-decoration:none"><div style="max-width:1100px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;text-align:center"><span style="font-size:24px">🇺🇸</span><span style="font-weight:800;letter-spacing:1px">UNDER NEW LOCAL OWNERSHIP — meet John &amp; Laura Rogers, Knoxville's newest neighbors</span><span style="border:2px solid rgba(255,255,255,.7);border-radius:999px;padding:6px 16px;font-size:13px;font-weight:800">Our Story &rarr;</span></div></a>
+
+<section class="section" id="how">
+  <span class="kicker">How It Works</span>
+  <h2>Be your own bartender</h2>
+  <div class="steps">
+    <div class="step"><div class="num">STEP 01</div><h3>Check in</h3><p>Grab a pour wristband at the front — it keeps a tab of everything you pour, so there's no waiting on a bartender all night.</p></div>
+    <div class="step"><div class="num">STEP 02</div><h3>Tap &amp; pour</h3><p>Walk the wall, tap your wristband on anything that looks good, and pour your own — a two-ounce taste or a full glass. Every tap shows what's flowing, its style and ABV.</p></div>
+    <div class="step"><div class="num">STEP 03</div><h3>Pay by the ounce</h3><p>You're only charged for exactly what you pour. Sample your way across Tennessee craft without committing to a single pint.</p></div>
+  </div>
+</section>
+
+<div class="dark-band">
+  <section class="section" id="taps">
+    <span class="kicker" style="color:var(--gold)">The Tap Wall</span>
+    <h2>68 taps, always rotating</h2>
+    <p style="color:#c5c1b4;max-width:680px;margin-top:10px">Local East Tennessee breweries pour right next to Nashville favorites, Southeast craft and legendary Belgian imports — plus wine, cider and hard seltzer. The wall changes constantly, so there's always a reason to come back.</p>
+    <div class="tap-grid">
+      <div class="tap-card"><b>68</b><h4>Digital Taps</h4><p>Beer, wine, cider &amp; seltzer — every tap screen shows the pour, the brewery and the price per ounce.</p></div>
+      <div class="tap-card"><b>TN</b><h4>Local First</h4><p>East Tennessee and Nashville craft always has a home on our wall — from Norris to Townsend to Music City.</p></div>
+      <div class="tap-card"><b>🥂</b><h4>Wine &amp; Bubbles</h4><p>Reds, whites and sparkling on tap — the mimosa bar runs every weekend.</p></div>
+      <div class="tap-card"><b>High-Grav</b><h4>Big Pours</h4><p>Imperial stouts, Belgian quads and other high-gravity rarities you won't find pouring anywhere else downtown.</p></div>
+    </div>
+    <!-- Live tap list: iPourIt public feed for Pour Taproom Knoxville (bar id 125).
+         Enabled by iPourIt support Nov 18 2026 (ticket 105530). -->
+    <h3 style="margin-top:44px;font-size:20px;letter-spacing:1px;text-transform:uppercase;color:var(--gold)">On the wall right now</h3>
+    <iframe src="https://ipourit.com/ontapiframe?barid=125&wrapper=true"
+            style="width:100%;height:600px;border:0;background:#fff"
+            loading="lazy" title="Live tap list — Pour Taproom Knoxville"></iframe>
+    <p style="font-size:13px;color:#8d889c;margin-top:14px">Live from the tap wall — this list updates automatically as kegs rotate. Follow <a href="https://www.instagram.com/pourtaproomknoxville/" target="_blank" rel="noopener" style="color:var(--gold)">@pourtaproomknoxville</a> for what's tapping this week.</p>
+    <h3 style="margin-top:36px;font-size:16px;letter-spacing:2px;text-transform:uppercase">Pouring our neighbors</h3>
+    <div class="brew-chips">
+      <span>Clinch River &middot; Norris</span>
+      <span>Peaceful Side &middot; Townsend</span>
+      <span>Half Batch &middot; Hendersonville</span>
+      <span>Tennessee Brew Works</span>
+      <span>Black Abbey</span>
+      <span>Bearded Iris</span>
+      <span>Yazoo</span>
+      <span>Music City Brewing</span>
+    </div>
+  </section>
+</div>
+
+<section class="section" id="menu">
+  <span class="kicker">The Kitchen</span>
+  <h2>Food worth staying for</h2>
+  <p style="color:#5a5a6e;max-width:640px;margin-top:10px">Shareables, stacked focaccia sammiches and na-cho (average) nachos — built to go with whatever you're pouring.</p>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <h3>Sharing is Caring</h3>
+      <ul>
+        <li><span>Beer Cheese &amp; Pretzels<em>lager beer cheese, 2 sourdough pretzels</em></span><span>9.99</span></li>
+        <li><span>Buffalo Chicken Dip<em>served with tortilla chips</em></span><span>9.99</span></li>
+        <li><span>Jalape&ntilde;o Pimento Cheese<em>served with tortilla chips</em></span><span>8.99</span></li>
+        <li><span>Fried Pickle Dip<em>cream cheese, dill pickle &amp; ranch</em></span><span>6.99</span></li>
+        <li><span>Chips &amp; Salsa<em>one refill available</em></span><span>4.99</span></li>
+        <li><span>Snack Pints<em>Goldfish, Cheez-Its or Chex Mix 1.99 &middot; Pickles 3.99</em></span><span></span></li>
+      </ul>
+    </div>
+    <div class="menu-card">
+      <h3>Sammiches</h3>
+      <ul>
+        <li><span>Grilled Cheese<em>mozzarella, Parmesan, smoked provolone, pesto aioli</em></span><span>9.99</span></li>
+        <li><span>Grilled Chicken<em>pesto aioli, pimento cheese &amp; bacon</em></span><span>9.99</span></li>
+        <li><span>Cuban-ish<em>carnitas pork, ham, Swiss, pickles, mustard</em></span><span>9.99</span></li>
+        <li><span>Sub a Cup of Soup<em>tomato bisque</em></span><span>2.99</span></li>
+      </ul>
+      <p style="font-size:13px;color:#8b8474;margin-top:12px">All sammiches on focaccia with your pick of chips — Lay's Classic or BBQ, Zapp's Voodoo, Miss Vickie's Jalape&ntilde;o or Spicy Dill Pickle.</p>
+    </div>
+    <div class="menu-card">
+      <h3>Na-Cho (Average) Nachos</h3>
+      <ul>
+        <li><span>Sweet Thai Chili Pork<em>carnitas, beer cheese, corn &amp; black bean salsa, avocado ranch, cotija</em></span><span>9.99</span></li>
+        <li><span>Buffalo Chicken Nachos<em>buffalo chicken, beer cheese, pickled onions, jalape&ntilde;os</em></span><span>9.99</span></li>
+        <li><span>Sodas &amp; Sweet Tea<em>Coke, Diet Coke, Sprite, Dr. Pepper, bottled sweet tea</em></span><span>2</span></li>
+        <li><span>Sugar-Free Energy<em>Monster or Red Bull</em></span><span>3</span></li>
+      </ul>
+    </div>
+    <div class="menu-card">
+      <h3>Specials &amp; Happy Hours</h3>
+      <ul>
+        <li><span>🇺🇸 Salute to Service Sundays<em>10% off for veterans — every Sunday</em></span><span></span></li>
+        <li><span>🥂 Mimosa Bar<em>50% off Prosecco + free juice — Sat &amp; Sun 12–5, all day Monday</em></span><span></span></li>
+        <li><span>🧠 Trivia Tuesday<em>8 pm &middot; free to play &middot; 15% off your tab for playing</em></span><span></span></li>
+        <li><span>🍷 Wine Wednesday<em>50% off all wines, all day</em></span><span></span></li>
+      </ul>
+      <p style="margin-top:16px"><a href="images/knoxville-food-menu.jpg" target="_blank" rel="noopener" style="color:var(--red);font-weight:800;font-size:13px;letter-spacing:1px;text-transform:uppercase;text-decoration:none">See the full menu &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="dark-band">
+  <section class="section" id="events">
+    <span class="kicker" style="color:var(--gold)">Always Something On</span>
+    <h2>This is your neighborhood taproom</h2>
+    <div class="event-cards">
+      <div class="event-card ec-5k" style="min-height:250px"><span class="tag">Every Sunday</span><h3>🇺🇸 Salute to Service</h3><p>Veteran-owned and proud of it: every Sunday, veterans get 10% off. Our way of saying thank you — every single week.</p></div>
+      <div class="event-card ec-trivia" style="min-height:250px"><span class="tag">Weekly</span><h3>Trivia Tuesday</h3><p>Every Tuesday at 8pm with Timeless Entertainment. Always free to play, 15% off your tab for playing, and the top 3 teams win prizes.</p></div>
+      <div class="event-card ec-live"><span class="tag">Game Day</span><h3>Vols Watch Parties</h3><p>Minutes from Neyland Stadium — pour your pregame, watch every down, and let someone else fight the parking.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:34px;max-width:720px">
+      <a href="images/knoxville-trivia-tuesday.jpg" target="_blank" rel="noopener" style="display:block"><img src="images/knoxville-trivia-tuesday.jpg" alt="Trivia Night — every Tuesday 8pm, always free to play" style="width:100%;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.4)"></a>
+      <a href="images/knoxville-food-menu.jpg" target="_blank" rel="noopener" style="display:block"><img src="images/knoxville-food-menu.jpg" alt="Pour Taproom Knoxville food menu" style="width:100%;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.4)"></a>
+    </div>
+    <p style="font-size:13px;color:#8d889c;margin-top:12px">Tap a poster for the full-size version — plus the <a href="images/knoxville-chips-menu.jpg" target="_blank" rel="noopener" style="color:var(--gold)">chip lineup</a>.</p>
+  </section>
+</div>
+
+<section class="section" id="calendar">
+  <span class="kicker">Event Calendar</span>
+  <h2>What's happening this month</h2>
+  <div class="cal-wrap">
+    <div class="cal-head">
+      <button id="cal-prev" aria-label="Previous month">&lsaquo;</button>
+      <h3 id="cal-title">Month</h3>
+      <button id="cal-next" aria-label="Next month">&rsaquo;</button>
+    </div>
+    <div class="cal-grid" id="cal-grid"></div>
+  </div>
+  <p style="font-size:13px;color:#8b8474;margin-top:12px">Private events may adjust public hours — check <a href="https://www.instagram.com/pourtaproomknoxville/" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">Instagram</a> for the latest.</p>
+</section>
+
+<section class="section" id="instagram" style="padding-top:20px">
+  <span class="kicker">On the Gram</span>
+  <h2>Lately at Pour Knoxville</h2>
+  <div class="ig-grid">
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfCfC1uEeIw/" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dejs-nOkSBv/" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeMdqXVkWGX/" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dd_s308l4uX/" data-instgrm-version="14"></blockquote>
+  </div>
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <p style="text-align:center;margin-top:22px"><a class="btn btn-dark" href="https://www.instagram.com/pourtaproomknoxville/" target="_blank" rel="noopener">Follow @pourtaproomknoxville</a></p>
+</section>
+
+<section class="section" id="visit" style="padding-top:28px">
+  <span class="kicker">Plan Your Visit</span>
+  <h2>Hours &amp; getting here</h2>
+  <div class="visit" style="margin-top:26px">
+    <div>
+      <h3 style="font-size:18px">&#128205; 207 West Jackson Ave, Knoxville, TN 37902</h3>
+      <p style="font-size:14px;color:#5a5a6e;margin-top:6px">In the historic Jackson Terminal, in the heart of the Old City — steps from the Smokies ballpark and a short walk from Gay Street and Market Square.</p>
+      <table class="hours-table">
+        <tr><td>Monday &ndash; Thursday</td><td>12:00 pm &ndash; 12:00 am</td></tr>
+        <tr><td>Friday &amp; Saturday</td><td>12:00 pm &ndash; 1:00 am</td></tr>
+        <tr><td>Sunday</td><td>12:00 pm &ndash; 5:00 pm</td></tr>
+      </table>
+      <iframe src="https://maps.google.com/maps?q=Pour%20Taproom%20207%20West%20Jackson%20Ave%20Knoxville%20TN&output=embed" style="width:100%;height:260px;border:0;border-radius:14px;margin-top:16px" loading="lazy" title="Map to Pour Taproom Knoxville"></iframe>
+    </div>
+    <div>
+      <h3 style="font-size:18px">&#128663; Parking &amp; good to know</h3>
+      <div class="parking">
+        <ul>
+          <li><b>Street parking</b> along Jackson Ave and throughout the Old City — free evenings &amp; weekends.</li>
+          <li><b>Old City / Jackson Ave garages</b> within a two-block walk.</li>
+          <li><b>Rideshare drop-off:</b> right out front on West Jackson Ave.</li>
+          <li><b>Covered boardwalk patio</b> + indoor seating — board games and darts inside, dogs welcome on the patio.</li>
+          <li><b>Smokies game day?</b> The ballpark is right up Jackson Ave — pour your pregame and walk over.</li>
+        </ul>
+      </div>
+      <div class="photo-slot" style="margin-top:18px">PHOTO SLOT — drop in a great shot of the tap wall or patio here<br>(e.g. from @pourtaproomknoxville)</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <div class="strip">
+    <a href="locations-knoxville-private-events.html"><div class="emoji">🎉</div><h4>Private Events</h4><p>Birthdays, corporate nights, rehearsal dinners — take over a section or the whole taproom.</p><span class="go">Start Planning &rarr;</span></a>
+    <a href="locations-knoxville-about.html"><div class="emoji">🧡</div><h4>Meet John &amp; Laura</h4><p>A veteran-and-family-owned taproom with Vols spirit to spare — read the Rogers family story.</p><span class="go">Meet the Owners &rarr;</span></a>
+    <a href="https://www.instagram.com/pourtaproomknoxville/" target="_blank" rel="noopener"><div class="emoji">📸</div><h4>Follow Along</h4><p>Fresh taps, weekly specials and event announcements, straight from the taproom.</p><span class="go">@pourtaproomknoxville &rarr;</span></a>
+  </div>
+</section>
+
+<a class="home-fab" href="index.html" aria-label="Back to the Pour Taproom master page">
+  <img src="images/PTRLogo-copy.png" alt="Pour Taproom logo">
+  <span>Back to Pour</span>
+</a>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <img src="images/PTRLogo-copy.png" alt="Pour Taproom" style="height:96px;margin-bottom:12px">
+      <h5 style="margin-top:4px">Pour Taproom Knoxville</h5>
+      <p style="font-size:14px;line-height:1.7">207 West Jackson Ave<br>Knoxville, TN 37902<br>knoxville@pourtaproom.com</p>
+    </div>
+    <div>
+      <h5>Knoxville</h5>
+      <a href="locations-knoxville.html">Taproom Home</a>
+      <a href="locations-knoxville-private-events.html">Private Events</a>
+      <a href="locations-knoxville-about.html">About the Owners</a>
+      <a href="locations-knoxville.html#calendar">Event Calendar</a>
+      <a href="locations-knoxville.html#menu">Food Menu</a>
+    </div>
+    <div>
+      <h5>Connect</h5>
+      <a href="https://www.instagram.com/pourtaproomknoxville/" target="_blank" rel="noopener">Instagram — @pourtaproomknoxville</a>
+      <a href="index.html">Pour Taproom National</a>
+      <a href="locations.html">All Locations</a>
+      <a href="contact.html">Franchising Opportunities</a>
+    </div>
+  </div>
+  <div class="legal">
+    <span>&copy; 2026 Pour Taproom Knoxville. All rights reserved. Pour responsibly.</span>
+  </div>
+</footer>
+
+<script>
+/* ===== EVENT CALENDAR =====
+   Edit the two lists below to manage the calendar.
+   recurring: weekday 0=Sun ... 6=Sat. oneoff: exact dates (YYYY-MM-DD). */
+const recurring = [
+  {weekday: 0, title: "🇺🇸 Salute to Service — 10% off veterans", cls: "red"},
+  {weekday: 0, title: "Mimosa Bar 12–5", cls: "gold"},
+  {weekday: 1, title: "Mimosa Monday", cls: "gold"},
+  {weekday: 2, title: "Trivia 8pm · 15% off players", cls: ""},
+  {weekday: 3, title: "Wine Wednesday — 50% off wines", cls: ""},
+  {weekday: 6, title: "Mimosa Bar 12–5", cls: "gold"}
+];
+/* Add dated events here, e.g. {date: "2026-12-31", title: "NYE at Pour", cls: "red"} */
+const oneoff = [];
+let view = new Date(); view.setDate(1);
+const $ = id => document.getElementById(id);
+function render(){
+  const y = view.getFullYear(), m = view.getMonth();
+  $("cal-title").textContent = view.toLocaleString("en-US",{month:"long",year:"numeric"});
+  const grid = $("cal-grid"); grid.innerHTML = "";
+  ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].forEach(d=>{
+    const el = document.createElement("div"); el.className="cal-dow"; el.textContent=d; grid.appendChild(el);
+  });
+  const first = new Date(y,m,1).getDay(), days = new Date(y,m+1,0).getDate();
+  const today = new Date();
+  for(let i=0;i<first;i++){const el=document.createElement("div");el.className="cal-cell";grid.appendChild(el);}
+  for(let d=1;d<=days;d++){
+    const cell = document.createElement("div"); cell.className="cal-cell";
+    const dt = new Date(y,m,d);
+    if(dt.toDateString()===today.toDateString()) cell.classList.add("today");
+    cell.innerHTML = '<span class="d">'+d+'</span>';
+    const iso = y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+    oneoff.filter(e=>e.date===iso).forEach(e=>{
+      cell.innerHTML += '<span class="cal-ev '+(e.cls||"")+'">'+e.title+'</span>';
+    });
+    recurring.filter(e=>e.weekday===dt.getDay()).forEach(e=>{
+      cell.innerHTML += '<span class="cal-ev '+(e.cls||"")+'">'+e.title+'</span>';
+    });
+    grid.appendChild(cell);
+  }
+}
+$("cal-prev").onclick = ()=>{view.setMonth(view.getMonth()-1);render();};
+$("cal-next").onclick = ()=>{view.setMonth(view.getMonth()+1);render();};
+render();
+</script>
+
+<div style="position:fixed;bottom:0;left:0;right:0;z-index:2147483647;background:#e8a33d;color:#2b1d02;font:700 12px/1.5 -apple-system,sans-serif;text-align:center;padding:7px 12px">REVIEW DRAFT &mdash; live embeds (tap lists, maps, videos, third-party forms) are disabled in this preview but work on the real site &nbsp;&middot;&nbsp; <a href="../index.html" style="color:#2b1d02">&larr; Back to review home</a></div>
+</body>
+</html>

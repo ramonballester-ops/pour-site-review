@@ -1,0 +1,27 @@
+<!-- ==================================================================
+POUR TAPROOM NETWORK — "BACK TO POUR" FLOATING BUTTON
+Paste this whole block just before the closing <div style="position:fixed;bottom:0;left:0;right:0;z-index:2147483647;background:#e8a33d;color:#2b1d02;font:700 12px/1.5 -apple-system,sans-serif;text-align:center;padding:7px 12px">REVIEW DRAFT &mdash; live embeds (tap lists, maps, videos, third-party forms) are disabled in this preview but work on the real site &nbsp;&middot;&nbsp; <a href="../index.html" style="color:#2b1d02">&larr; Back to review home</a></div>
+</body> tag of any
+Pour Taproom location website (works on WordPress, GoDaddy Website
+Builder custom-code blocks, Squarespace code injection, etc.).
+
+What it does: when a visitor arrives from pourtaproom.com, a floating
+Pour-logo button appears in the bottom-right corner that takes them
+back to the master site. Regular visitors never see it.
+=================================================================== -->
+<a id="pour-hq-fab" href="https://pourtaproom.com/"
+   aria-label="Back to the Pour Taproom master page"
+   style="display:none;position:fixed;right:18px;bottom:18px;z-index:99999;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 20px 8px 10px;box-shadow:0 8px 26px rgba(26,26,46,.35);text-decoration:none;color:#1a1a2e;font:800 12px/1.2 -apple-system,'Segoe UI',sans-serif;letter-spacing:1.5px;text-transform:uppercase;border:2px solid #cc3337">
+  <img src="https://pourtaproom.com/images/PTRLogo-copy.png" alt="Pour Taproom" style="height:42px;display:block">
+  <span>Back&nbsp;to&nbsp;Pour</span>
+</a>
+<script>
+(function(){
+  try{
+    var ref = document.referrer ? new URL(document.referrer).hostname : '';
+    if (/(^|\.)pourtaproom\.com$/.test(ref)) sessionStorage.setItem('fromPourHQ','1');
+    if (sessionStorage.getItem('fromPourHQ')==='1') document.getElementById('pour-hq-fab').style.display='flex';
+  }catch(e){}
+})();
+</script>
+<!-- ============================ END BLOCK ============================ -->

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join the Team - Pour Taproom Atlanta</title>
+<meta name="description" content="Work at Pour Taproom Atlanta — servers and line cooks at our BeltLine taproom.">
+<link rel="icon" href="images/wp/cropped-Logo_red-01.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html"><img src="images/wp/PTRLogo-copy.png" alt="Pour Taproom" style="height:60px"> <span style="font-size:15px;letter-spacing:2px">ATLANTA</span></a>
+    <label for="navtoggle" class="nav-burger" aria-label="Menu">&#9776;</label>
+    <input type="checkbox" id="navtoggle">
+    <div class="nav-links">
+      <div class="dd"><a href="beltline-location.html">Beltline</a>
+        <div class="dd-menu">
+          <a href="beltline-location.html">Beltline Location</a>
+          <a href="beltline-menu.html">Beltline Menu</a>
+          <a href="beltline-private-events.html">Beltline Private Events</a>
+        </div>
+      </div>
+      <a href="private-events.html">Private Events</a>
+      <a href="boozy-brains-trivia.html">Trivia</a>
+      <div class="dd"><a href="#">More</a>
+        <div class="dd-menu">
+          <a href="https://pourtaproom.digitalgiftcardmanager.com/landingpage" target="_blank" rel="noopener">Purchase Gift Cards</a>
+          <a href="https://shop.pourtaproomatlanta.com/" target="_blank" rel="noopener">Merch</a>
+          <a href="https://tipsytaps5k.com" target="_blank" rel="noopener">Tipsy Taps 5K</a>
+          <a href="events-gallery.html">Events Gallery</a>
+          <a href="join-the-team.html">Join the Team</a>
+        </div>
+      </div>
+    </div>
+    <a class="nav-cta" href="private-events.html">Book an Event</a>
+  </div>
+</nav>
+
+
+<div class="page-hero" style="--ph-img:url(images/wp/PTR2022_318.jpeg)">
+  <span class="kicker" style="color:var(--gold)">Careers</span>
+  <h1>Join the <em>Team</em></h1>
+  <p>Complete the form below and a member of our team will be in contact if your experience fits our needs. Don't forget to attach your resume to the email!</p>
+</div>
+<section class="section">
+  <div class="form-card">
+    <form id="apply-form">
+      <label for="af-name">Name</label>
+      <input type="text" id="af-name" required>
+      <label for="af-phone">Phone</label>
+      <input type="tel" id="af-phone" required>
+      <label for="af-email">Email</label>
+      <input type="email" id="af-email" required>
+      <label>Position(s) applied for:</label>
+      <div class="checks">
+        <label><input type="checkbox" name="pos" value="Server"> Server</label>
+        <label><input type="checkbox" name="pos" value="Line Cook"> Line Cook</label>
+      </div>
+      <label for="af-notes">Anything else we should know?</label>
+      <textarea id="af-notes" rows="4"></textarea>
+      <button class="btn btn-red" type="submit">Open Email to Apply</button>
+      <p style="font-size:13px;color:#8b8474;margin-top:14px">Submitting opens a pre-filled email to our hiring team — <b>attach your resume</b> before you hit send. Or email us directly at <a href="mailto:atlanta@pourtaproom.com" style="color:var(--red)">atlanta@pourtaproom.com</a>.</p>
+    </form>
+  </div>
+</section>
+<script>
+document.getElementById('apply-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  var v = function(id){ return document.getElementById(id).value; };
+  var checked = function(n){ return Array.from(document.querySelectorAll('input[name='+n+']:checked')).map(function(c){return c.value;}).join(', ') || '(none selected)'; };
+  var body = 'Name: ' + v('af-name') + '\nPhone: ' + v('af-phone') + '\nEmail: ' + v('af-email') +
+    '\nPosition(s): ' + checked('pos') +
+    '\n\nNotes:\n' + v('af-notes') + '\n\n(Resume attached)';
+  window.location.href = 'mailto:atlanta@pourtaproom.com?subject=' + encodeURIComponent('Job Application - ' + v('af-name')) + '&body=' + encodeURIComponent(body);
+});
+</script>
+
+
+<a class="home-fab" id="pour-hq-fab" href="../pour-national/index.html" aria-label="Back to the Pour Taproom master page">
+  <img src="images/wp/PTRLogo-copy.png" alt="Pour Taproom logo">
+  <span>Back to Pour</span>
+</a>
+<script>
+(function(){
+  try{
+    var ref = document.referrer ? new URL(document.referrer).hostname : '';
+    if (/(^|\.)pourtaproom\.com$/.test(ref)) sessionStorage.setItem('fromPourHQ','1');
+    if (sessionStorage.getItem('fromPourHQ')==='1') document.getElementById('pour-hq-fab').style.display='flex';
+  }catch(e){}
+})();
+</script>
+
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <img src="images/wp/PTRLogo-copy.png" alt="Pour Taproom" style="height:96px;margin-bottom:12px">
+      <h5 style="margin-top:4px">Pour Taproom Atlanta</h5>
+      <a href="../pd-atl/index.html" target="_blank" rel="noopener"><img src="images/pizza-dynamo-1.png" alt="Pizza Dynamo — sister brand" style="height:44px;margin:8px 0"></a>
+      <p style="font-size:14px;line-height:1.7">661 Auburn Ave NE, Suite 230<br>Atlanta, GA 30312<br>events@pourtaproom.com</p>
+      <div class="badges" style="justify-content:flex-start">
+        <a href="https://www.theknot.com/marketplace/pour-taproom-atlanta-ga-2072897" target="_blank" rel="noopener"><img src="images/wp/the-knot-badge.png" alt="The Knot"></a>
+        <img src="images/wp/member-badge-2026-copy.png" alt="Member badge 2026">
+      </div>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="beltline-location.html">Beltline Location</a>
+      <a href="beltline-menu.html">Menu</a>
+      <a href="private-events.html">Private Events</a>
+      <a href="boozy-brains-trivia.html">Boozy Brains Trivia</a>
+      <a href="https://tipsytaps5k.com" target="_blank" rel="noopener">Tipsy Taps 5K</a>
+      <a href="https://pourtaproom.digitalgiftcardmanager.com/landingpage" target="_blank" rel="noopener">Gift Cards</a>
+      <a href="https://shop.pourtaproomatlanta.com/" target="_blank" rel="noopener">Merch Shop</a>
+      <a href="join-the-team.html">Join the Team</a>
+    </div>
+    <div>
+      <h5>Follow</h5>
+      <a href="https://www.instagram.com/pourtaproom_beltline/" target="_blank" rel="noopener">Instagram — @pourtaproom_beltline</a>
+      <a href="https://www.facebook.com/287526155264902" target="_blank" rel="noopener">Facebook — Pour Taproom Atlanta</a>
+      <a href="https://www.tiktok.com/@pourtaproom.atl" target="_blank" rel="noopener">TikTok — @pourtaproom.atl</a>
+      <a href="mailto:events@pourtaproom.com?subject=Newsletter%20signup&body=Please%20add%20me%20to%20the%20Pour%20Taproom%20Atlanta%20newsletter.%20My%20name%20is%3A%20">Join our Newsletter</a>
+    </div>
+  </div>
+  <div class="legal">
+    <span>&copy; 2026 Pour Taproom Atlanta. All rights reserved. Pour responsibly.</span>
+    <span><a href="https://www.theknot.com/marketplace/pour-taproom-atlanta-ga-2072897" target="_blank" rel="noopener" style="color:#b9b4a6">Featured on The Knot</a></span>
+  </div>
+</footer>
+
+<div style="position:fixed;bottom:0;left:0;right:0;z-index:2147483647;background:#e8a33d;color:#2b1d02;font:700 12px/1.5 -apple-system,sans-serif;text-align:center;padding:7px 12px">REVIEW DRAFT &mdash; live embeds (tap lists, maps, videos, third-party forms) are disabled in this preview but work on the real site &nbsp;&middot;&nbsp; <a href="../index.html" style="color:#2b1d02">&larr; Back to review home</a></div>
+</body>
+</html>
